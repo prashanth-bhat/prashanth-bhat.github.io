@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prashanth Bhat - Portfolio Website">
+    <title>Prashanth Bhat | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">PB</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hi, my name is</p>
+            <h1 class="hero-title">Prashanth Bhat</h1>
+            <h2 class="hero-subtitle">I build things for the digital world.</h2>
+            <p class="hero-description">
+                I'm a software engineer specializing in building exceptional digital experiences. 
+                Currently focused on creating innovative solutions and scalable applications.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/prashanthbhat" target="_blank" aria-label="GitHub" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/prashanth-bhat-bg" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="mailto:your.email@example.com" aria-label="Email" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Prashanth, a passionate software engineer who enjoys creating innovative 
+                        solutions that make a difference. My journey in technology began with a curiosity 
+                        about how things work, which evolved into a career building robust applications.
+                    </p>
+                    <p>
+                        I specialize in full-stack development with a focus on creating scalable, 
+                        maintainable, and user-friendly applications. I'm constantly learning and 
+                        adapting to new technologies to stay at the forefront of the industry.
+                    </p>
+                    <p>Here are some technologies I work with:</p>
+                    <ul class="tech-list">
+                        <li>JavaScript (ES6+)</li>
+                        <li>React & Next.js</li>
+                        <li>Node.js & Express</li>
+                        <li>Python & Django</li>
+                        <li>TypeScript</li>
+                        <li>MongoDB & PostgreSQL</li>
+                        <li>AWS & Docker</li>
+                        <li>Git & CI/CD</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://via.placeholder.com/300x300/4a90e2/ffffff?text=PB" alt="Prashanth Bhat">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Senior Software Engineer</h3>
+                        <h4>Company Name</h4>
+                        <p class="timeline-date">Jan 2022 - Present</p>
+                        <ul>
+                            <li>Led development of scalable web applications serving 100K+ users</li>
+                            <li>Architected and implemented microservices infrastructure</li>
+                            <li>Mentored junior developers and conducted code reviews</li>
+                            <li>Improved application performance by 40% through optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Software Engineer</h3>
+                        <h4>Previous Company</h4>
+                        <p class="timeline-date">Jun 2019 - Dec 2021</p>
+                        <ul>
+                            <li>Developed and maintained full-stack web applications</li>
+                            <li>Collaborated with cross-functional teams to deliver features</li>
+                            <li>Implemented RESTful APIs and database schemas</li>
+                            <li>Participated in agile development processes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Developer</h3>
+                        <h4>First Company</h4>
+                        <p class="timeline-date">Jan 2018 - May 2019</p>
+                        <ul>
+                            <li>Built responsive web interfaces using modern frameworks</li>
+                            <li>Worked on bug fixes and feature enhancements</li>
+                            <li>Learned best practices in software development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400/4a90e2/ffffff?text=Project+1" alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" title="View Live">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>
+                            A full-featured e-commerce platform with user authentication, product management, 
+                            shopping cart, and payment integration. Built with modern technologies for optimal performance.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400/50c878/ffffff?text=Project+2" alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" title="View Live">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>
+                            A collaborative task management application with real-time updates, team collaboration 
+                            features, and analytics dashboard. Supports offline functionality with PWA capabilities.
+                        </p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>PostgreSQL</span>
+                            <span>Socket.io</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/600x400/ff6b6b/ffffff?text=Project+3" alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" title="View Live">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI-Powered Analytics Dashboard</h3>
+                        <p>
+                            An intelligent analytics platform that provides insights using machine learning. 
+                            Features data visualization, predictive analytics, and automated reporting.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>TensorFlow</span>
+                            <span>D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <div class="skill-items">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>TypeScript</span>
+                        <span>React</span>
+                        <span>Next.js</span>
+                        <span>Vue.js</span>
+                        <span>Sass/SCSS</span>
+                        <span>Tailwind CSS</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <div class="skill-items">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>Flask</span>
+                        <span>REST APIs</span>
+                        <span>GraphQL</span>
+                        <span>Microservices</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database & Storage</h3>
+                    <div class="skill-items">
+                        <span>MongoDB</span>
+                        <span>PostgreSQL</span>
+                        <span>MySQL</span>
+                        <span>Redis</span>
+                        <span>Firebase</span>
+                        <span>Elasticsearch</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tools & DevOps</h3>
+                    <div class="skill-items">
+                        <span>Git</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>AWS</span>
+                        <span>CI/CD</span>
+                        <span>Jenkins</span>
+                        <span>Webpack</span>
+                        <span>Jest</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>
+                    I'm currently open to new opportunities and interesting projects. 
+                    Whether you have a question, want to collaborate, or just want to say hi, 
+                    feel free to reach out!
+                </p>
+                <a href="mailto:your.email@example.com" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Say Hello
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Prashanth Bhat. Designed & Built with <i class="fas fa-heart"></i></p>
+            <div class="footer-links">
+                <a href="https://github.com/prashanthbhat" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/prashanth-bhat-bg" target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
