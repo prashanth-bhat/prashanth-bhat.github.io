@@ -1,6 +1,6 @@
-# Deploy to GitHub Pages (prashabh.github.io)
+# Deploy to GitHub Pages (prashanth-bhat.github.io)
 
-Follow these steps to deploy your portfolio website to GitHub Pages at `https://prashabh.github.io`
+Follow these steps to deploy your portfolio website to GitHub Pages at `https://prashanth-bhat.github.io`
 
 ## Prerequisites
 - A GitHub account (create one at https://github.com if you don't have one)
@@ -23,7 +23,7 @@ git commit -m "Initial commit: Portfolio website"
 1. Go to https://github.com
 2. Click the **"+"** icon in the top right corner
 3. Select **"New repository"**
-4. **IMPORTANT**: Name your repository exactly: `prashabh.github.io`
+4. **IMPORTANT**: Name your repository exactly: `prashanth-bhat.github.io`
    - This special naming convention tells GitHub to host it as your main GitHub Pages site
 5. **Do NOT** initialize with README, .gitignore, or license (we already have these)
 6. Click **"Create repository"**
@@ -33,21 +33,21 @@ git commit -m "Initial commit: Portfolio website"
 After creating the repository, GitHub will show you commands. Run these in your terminal:
 
 ```bash
-git remote add origin https://github.com/prashabh/prashabh.github.io.git
+git remote add origin https://github.com/prashanth-bhat/prashanth-bhat.github.io.git
 git branch -M main
 git push -u origin main
 ```
 
 **Alternative if you prefer SSH:**
 ```bash
-git remote add origin git@github.com:prashabh/prashabh.github.io.git
+git remote add origin git@github.com:prashanth-bhat/prashanth-bhat.github.io.git
 git branch -M main
 git push -u origin main
 ```
 
 ### Step 4: Enable GitHub Pages (Usually Automatic)
 
-1. Go to your repository on GitHub: `https://github.com/prashabh/prashabh.github.io`
+1. Go to your repository on GitHub: `https://github.com/prashanth-bhat/prashanth-bhat.github.io`
 2. Click on **"Settings"** tab
 3. Scroll down to **"Pages"** in the left sidebar
 4. Under **"Source"**, ensure it's set to:
@@ -60,7 +60,7 @@ git push -u origin main
 - GitHub will automatically build and deploy your site
 - This usually takes 1-3 minutes
 - You'll see a green checkmark when it's ready
-- Your site will be live at: **https://prashabh.github.io**
+- Your site will be live at: **https://prashanth-bhat.github.io**
 
 ## Updating Your Website
 
@@ -102,19 +102,19 @@ git remote -v
 ## Troubleshooting
 
 ### Issue: "Repository already exists"
-- The repository name `prashabh.github.io` might already be taken
+- The repository name `prashanth-bhat.github.io` might already be taken
 - Check if you already have a repository with this name
-- Delete the old one or use a different GitHub username
+- Delete the old one if you want to replace it
 
 ### Issue: "Permission denied"
 - You may need to set up SSH keys or use a personal access token
-- For HTTPS, use: `https://github.com/prashabh/prashabh.github.io.git`
+- For HTTPS, use: `https://github.com/prashanth-bhat/prashanth-bhat.github.io.git`
 - For SSH, set up SSH keys first: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 
 ### Issue: "Site not loading after deployment"
 - Wait 5-10 minutes for initial deployment
 - Check GitHub Actions tab for build status
-- Ensure your repository is named exactly `prashabh.github.io`
+- Ensure your repository is named exactly `prashanth-bhat.github.io`
 - Make sure `index.html` is in the root directory
 
 ### Issue: "404 Page Not Found"
@@ -132,13 +132,13 @@ If you want to use a custom domain like `www.yourname.com`:
    www.yourname.com
    ```
 3. Configure DNS settings at your domain registrar:
-   - Add a CNAME record pointing to `prashabh.github.io`
+   - Add a CNAME record pointing to `prashanth-bhat.github.io`
 4. In GitHub repository Settings → Pages, add your custom domain
 
 ## Verification
 
 After deployment, verify your site:
-- ✅ Visit https://prashabh.github.io
+- ✅ Visit https://prashanth-bhat.github.io
 - ✅ Check all sections load correctly
 - ✅ Test navigation links
 - ✅ Test on mobile devices
@@ -158,4 +158,4 @@ After deployment, verify your site:
 - Git Documentation: https://git-scm.com/doc
 - Stack Overflow: https://stackoverflow.com/questions/tagged/github-pages
 
-**Your site will be live at: https://prashabh.github.io** 🎉
+**Your site will be live at: https://prashanth-bhat.github.io** 🎉
